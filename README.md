@@ -20,3 +20,11 @@ Documentação prática da implantação de uma aplicação web de cafeteria (`/
 ## Documentação Complementar
 
 * [Registro de Troubleshooting](docs/troubleshooting.md)
+
+## Ferramentas e Tecnologias Utilizadas
+
+* **Computação em nuvem e rede:** Amazon EC2, Security Groups, VPC e EC2 Instance Connect na região `us-west-2`
+* **Automação e linha de comandos:** AWS CLI, scripts Bash e inicialização via `cloud-init`
+* **Sistema operativo e edição:** Amazon Linux 2023 e editor `vi`
+* **Stack da aplicação web:** Apache (`httpd`), PHP e MariaDB
+* **Diagnóstico:** Navegador web e logs do sistema (`/var/log/cloud-init-output.log`)
