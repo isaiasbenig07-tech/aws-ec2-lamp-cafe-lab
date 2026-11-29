@@ -33,7 +33,7 @@ Documentação prática da implantação de uma aplicação web de cafeteria (`/
 * **Criação da instância `cafeserver` (`i-039b98ff2853b75a9`) e atribuição do IP público `18.236.209.33`:**
   ![Instância cafeserver criada](evidence/02-ec2-cafeserver-ip.png.png)
 * **Conclusão do `cloud-init` com configuração de senha root e banco de dados:**
-  ![Log do cloud-init](evidence/03-cloud-init-log.png.png)
+  ![Log do cloud-init](evidence/03-cloud-init-log.png.png.png)
 
 ### Troubleshooting de Rede
 * **Falha inicial (`ERR_CONNECTION_TIMED_OUT`) ao tentar aceder ao endereço público antes de abrir a porta 80:**
